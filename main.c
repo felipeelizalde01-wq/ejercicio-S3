@@ -1,3 +1,12 @@
+/*
+Nombre: Felipe Elizalde
+Fecha: 2025 - 04 - 19
+Descripción: el programa permite gestionar sus notas en tres asignaturas
+             Matemáticas, Física y Química. Por cada materia, 
+             el sistema guarda 3 calificaciones diferentes para cada estudiante usando matrices.
+*/
+
+
 #include <stdio.h>
 
 int main (int argc, char *argv[]) {
